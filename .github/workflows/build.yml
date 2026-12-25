@@ -8,7 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip flat-wave.zip
+      - run: unzip "flat-wave (5).zip"
+     
       - uses: geode-sdk/build-geode-mod@main
         with:
           target: ${{ matrix.target }}
